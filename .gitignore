@@ -3,6 +3,7 @@
 
 # Database backup files
 DATABASE/*.sql
+!DATABASE/setup.sql
 
 # VS Code settings
 .vscode/

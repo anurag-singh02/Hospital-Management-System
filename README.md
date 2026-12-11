@@ -1,40 +1,72 @@
-# Hospital Management System
+🏥 Hospital Management System
 
-## Project Overview
-The Hospital Management System is a Java-based desktop application developed using Java Swing and MySQL.
+A Java-based desktop application developed using Java Swing, JDBC and MySQL to manage essential hospital operations through a graphical user interface.
 
-It helps manage hospital operations through a graphical user interface.
+📌 Project Overview
 
-## Technologies Used
+The Hospital Management System is designed to simplify hospital management activities by providing an organised platform for handling patient records, doctor information, appointments and billing operations.
+
+🛠️ Technologies Used
+
 - Java
 - Java Swing
+- JDBC (Java Database Connectivity)
 - MySQL
-- JDBC
-- VS Code
 - MySQL Workbench
+- Visual Studio Code
 
-## Modules
+📂 Project Modules
+
 1. Patient Management
 2. Doctor Management
 3. Appointment Management
 4. Billing Management
 
-## Database
-Database Name: hospital_db
+✨ Features
 
-## Features
-- Add, update, view and delete patient records.
+- Add, view, update and delete patient records.
 - Manage doctor information.
 - Book, update, cancel and search appointments.
 - Generate and manage patient bills.
-- Store records permanently in MySQL.
+- Connect the application with a MySQL database.
+- Store patient records permanently in MySQL.
 
-## How to Run
-1. Install JDK.
-2. Install MySQL Server.
-3. Add MySQL Connector/J to the project.
-4. Configure database credentials in DBConnection.java.
-5. Run Main.java.
+🗄️ Database Information
 
-## Developed By
+Database Name: "hospital_db"
+
+Database: MySQL
+
+The application uses JDBC to communicate with the MySQL database.
+
+⚙️ Requirements
+
+- JDK 21 or compatible Java version.
+- MySQL Server.
+- MySQL Connector/J.
+- Visual Studio Code (recommended).
+
+🚀 How to Run
+
+1. Install JDK and MySQL Server.
+2. Clone or download this repository.
+3. Open the project in Visual Studio Code.
+4. Create the MySQL database named "hospital_db".
+5. Configure the "HOSPITAL_DB_PASSWORD" environment variable with your MySQL password.
+6. Ensure the MySQL Connector/J library is available in the "lib" folder.
+7. Run "Main.java".
+
+🔐 Database Security
+
+Database credentials are managed using environment variables rather than hardcoded passwords.
+
+The MySQL password is stored in the local environment variable:
+
+"HOSPITAL_DB_PASSWORD"
+
+Never share or upload your database password.
+
+👨‍💻 Developed By
+
 Anurag Singh
+BCA Student
