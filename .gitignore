@@ -1,0 +1,19 @@
+# Java compiled files
+*.class
+
+# Database backup files
+DATABASE/*.sql
+
+# VS Code settings
+.vscode/
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# Build folders
+bin/
+target/
